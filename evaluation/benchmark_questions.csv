@@ -1,0 +1,17 @@
+id,input,expected_type
+
+1,What is OPC and why is it important for semiconductor yield?,rag
+
+2,Explain the difference between DRC and LVS.,rag
+
+3,LVS mismatch detected. PMOS source is floating.,log
+
+4,SPICE simulation failed. Error model NMOS not found.,log
+
+5,Which parameters are most related to yield degradation?,data
+
+6,Find abnormal wafers in the process data.,data
+
+7,for i in range(H): for j in range(W): output[i,j]=image[i,j]*mask[i,j],code
+
+8,Optimize this code for runtime bottleneck,code

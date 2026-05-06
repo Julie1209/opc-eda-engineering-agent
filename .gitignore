@@ -1,0 +1,74 @@
+# Environment variables
+
+.env
+
+.env.*
+
+
+
+# Python cache
+
+__pycache__/
+
+*.pyc
+
+*.pyo
+
+*.pyd
+
+.Python
+
+*.egg-info/
+
+.pytest_cache/
+
+
+
+# Virtual environments
+
+venv/
+
+.venv/
+
+env/
+
+conda-env/
+
+opc_agent_env/
+
+
+
+# Streamlit
+
+.streamlit/secrets.toml
+
+
+
+# OS files
+
+.DS_Store
+
+Thumbs.db
+
+
+
+# Generated outputs
+
+reports/
+
+data/uploads/
+
+
+
+# Logs
+
+*.log
+
+
+vector_db/
+
+
+
+# Jupyter
+
+.ipynb_checkpoints/

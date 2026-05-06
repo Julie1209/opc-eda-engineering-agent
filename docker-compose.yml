@@ -1,0 +1,25 @@
+services:
+
+  opc-eda-agent:
+
+    build: .
+
+    container_name: opc_eda_engineering_agent
+
+    ports:
+
+      - "8501:8501"
+
+      - "8000:8000"
+
+    env_file:
+
+      - .env
+
+    volumes:
+
+      - ./data:/app/data
+
+      - ./reports:/app/reports
+
+      - ./vector_db:/app/vector_db

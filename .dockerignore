@@ -1,0 +1,57 @@
+# Git
+
+.git
+
+.gitignore
+
+
+
+# Secrets
+
+.env
+
+.env.*
+
+
+
+# Python cache
+
+__pycache__/
+
+*.pyc
+
+*.pyo
+
+*.pyd
+
+*.egg-info/
+
+
+
+# Local environments
+
+venv/
+
+.venv/
+
+env/
+
+opc_agent_env/
+
+
+
+# Generated / temporary files
+
+reports/
+
+data/uploads/
+
+.ipynb_checkpoints/
+
+
+
+# OS files
+
+.DS_Store
+
+Thumbs.db
